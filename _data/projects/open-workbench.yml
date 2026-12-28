@@ -1,0 +1,13 @@
+name: Open Workbench
+desc: MIT-licensed local-first career toolkit for CV creation, job comparison, and application tracking. Volunteers can help with scoped QA and accessibility reviews using fictional data only.
+site: https://github.com/mkspillai/open-workbench
+tags:
+  - javascript
+  - html
+  - css
+  - accessibility
+  - testing
+  - privacy
+upforgrabs:
+  name: help wanted
+  link: https://github.com/mkspillai/open-workbench/labels/help%20wanted
